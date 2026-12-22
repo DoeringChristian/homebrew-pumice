@@ -1,9 +1,9 @@
 cask "pumice" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.7"
-  sha256 arm:   "39c4a85473498076fb15002a977759254d3f5be5917504b0362dd0af6ecc42e4",
-         intel: "8bb06d6317c3c896758a9b8f3db78a0e8929d385c2d5d2d43730f86359cb06b7"
+  version "0.3.8"
+  sha256 arm:   "03abc7895c5c1249db50a0295590a9a400bab0a236f1f2f1c1b784b0a481d5e3",
+         intel: "7d83c1626e700d74fd26e46e19046fcf8704ba0a63bc3e3a66f13fa81e45a16d"
 
   url "https://github.com/DoeringChristian/pumice/releases/download/v#{version}/Pumice-#{version}-mac-#{arch}.dmg"
   name "Pumice"
